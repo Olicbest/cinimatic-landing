@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aperture One</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="atmosphere" aria-hidden="true"></canvas>
+
+    <header class="nav">
+      <a class="brand" href="#hero" aria-label="Aperture One">
+        <span></span>
+        Aperture One
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#story">Story</a>
+        <a href="#features">Features</a>
+        <a href="#launch">Launch</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="hero">
+        <div class="hero-media" aria-hidden="true">
+          <div class="film-gate"></div>
+          <div class="lens-ring"></div>
+          <div class="light-bar"></div>
+        </div>
+
+        <div class="hero-copy">
+          <p class="eyebrow reveal">Cinematic Launch System</p>
+          <h1 class="headline">Turn your product reveal into a scene.</h1>
+          <p class="lede reveal">
+            A landing page concept for founders, studios, and creative teams who
+            want atmosphere, slow motion, and a first impression with gravity.
+          </p>
+          <div class="actions reveal">
+            <a class="button primary" href="#launch">Book the launch</a>
+            <a class="button ghost" href="#story">Watch the flow</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="story section" id="story">
+        <div class="section-copy">
+          <p class="eyebrow reveal">Scene Design</p>
+          <h2 class="headline">Built like a trailer, tuned like an interface.</h2>
+        </div>
+        <div class="story-strip reveal" aria-label="Landing page scenes">
+          <article>
+            <span>01</span>
+            <h3>Opening Impact</h3>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Slow Reveal</h3>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Conversion Frame</h3>
+          </article>
+        </div>
+      </section>
+
+      <section class="features section" id="features">
+        <div class="feature-panel reveal">
+          <div class="feature-visual" aria-hidden="true">
+            <span></span>
+          </div>
+          <div class="feature-copy">
+            <p class="eyebrow">Framework</p>
+            <h2 class="headline">Motion that guides attention without stealing it.</h2>
+            <ul>
+              <li>Slow scroll pacing and parallax depth</li>
+              <li>Frame-by-frame typography reveals</li>
+              <li>Canvas atmosphere with interactive light</li>
+              <li>Responsive composition for mobile and desktop</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="launch section" id="launch">
+        <div class="launch-copy">
+          <p class="eyebrow reveal">Now Casting</p>
+          <h2 class="headline">Make the first screen impossible to ignore.</h2>
+          <a class="launch-link reveal" href="mailto:hello@apertureone.studio">
+            hello@apertureone.studio
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <div class="scroll-meter" aria-hidden="true"><span></span></div>
+    <script src="./app.js"></script>
+  </body>
+</html>
